@@ -141,7 +141,7 @@ A lexical unit is the underlying vocabulary item; a lexical form is the form pro
 
 ## 6. Related specifications
 
-- `FF-02_Sense_Card_Specification.md`
+- `[Sense_Card_Specification](https://github.com/arachnid-twerp/lexical-frame-app/wiki/%23-FF%E2%80%9002-%E2%80%94-Sense-Card-Specification)`
 - `FF-03_Grammar_Card_Specification.md`
 - `FF-04_Lexical_Unit_and_Forms_Specification.md`
 - `FF-05_Grammatical_Can_Do_and_Release_Hierarchy.md`
