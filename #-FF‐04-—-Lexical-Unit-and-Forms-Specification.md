@@ -139,8 +139,8 @@ The implementation must:
 
 ## 10. Related specifications
 
-- `FF-01_Product_Architecture_and_Terminology.md`
-- `FF-02_Sense_Card_Specification.md`
-- `FF-05_Grammatical_Can_Do_and_Release_Hierarchy.md`
-- `FF-06_Learning_Progress_and_Mastery_Model.md`
+- [FF-01 — Product Architecture and Terminology](https://github.com/arachnid-twerp/lexical-frame-app/wiki/%23-FF%E2%80%9001-%E2%80%94-Product-Architecture-and-Terminology)
+- [FF-02 — Sense Card Specification](https://github.com/arachnid-twerp/lexical-frame-app/wiki/%23-FF%E2%80%9002-%E2%80%94-Sense-Card-Specification)
+- [FF-05 — Grammatical Can-Do Statements and Release Hierarchy](https://github.com/arachnid-twerp/lexical-frame-app/wiki/%23-FF%E2%80%9005-%E2%80%94-Grammatical-Can%E2%80%90Do-Statements-and-Release-Hierarchy)
+- [FF-06 — Learning Progress and Mastery Model](https://github.com/arachnid-twerp/lexical-frame-app/wiki/%23-FF%E2%80%9006-%E2%80%94-Learning-Progress-and-Mastery-Model)
 
