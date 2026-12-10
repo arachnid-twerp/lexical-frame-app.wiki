@@ -125,7 +125,7 @@ The system must:
 
 ## 10. Related specifications
 
-- `FF-01_Product_Architecture_and_Terminology.md`
-- `FF-03_Grammar_Card_Specification.md`
-- `FF-06_Learning_Progress_and_Mastery_Model.md`
+- [FF-01 — Product Architecture and Terminology](https://github.com/arachnid-twerp/lexical-frame-app/wiki/%23-FF%E2%80%9001-%E2%80%94-Product-Architecture-and-Terminology)
+- [FF-03 — Grammar Card Specification](https://github.com/arachnid-twerp/lexical-frame-app/wiki/%23-FF%E2%80%9003-%E2%80%94-Grammar-Card-Specification)
+- [FF-06 — Learning Progress and Mastery Model](https://github.com/arachnid-twerp/lexical-frame-app/wiki/%23-FF%E2%80%9006-%E2%80%94-Learning-Progress-and-Mastery-Model)
 
