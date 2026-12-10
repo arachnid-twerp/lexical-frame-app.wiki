@@ -178,9 +178,9 @@ Before production scoring is implemented, specify:
 
 ## 10. Related specifications
 
-- `FF-02_Sense_Card_Specification.md`
-- `FF-03_Grammar_Card_Specification.md`
-- `FF-04_Lexical_Unit_and_Forms_Specification.md`
-- `FF-05_Grammatical_Can_Do_and_Release_Hierarchy.md`
-- `FF-07_Data_Model_and_Relationship_Schema.md` (to be created before detailed database implementation)
+- [FF-02 — Sense Card Specification](https://github.com/arachnid-twerp/lexical-frame-app/wiki/%23-FF%E2%80%9002-%E2%80%94-Sense-Card-Specification)
+- [FF-03 — Grammar Card Specification](https://github.com/arachnid-twerp/lexical-frame-app/wiki/%23-FF%E2%80%9003-%E2%80%94-Grammar-Card-Specification)
+- [FF-04 — Lexical Unit and Forms Specification](https://github.com/arachnid-twerp/lexical-frame-app/wiki/%23-FF%E2%80%9004-%E2%80%94-Lexical-Unit-and-Forms-Specification)
+- [FF-05 — Grammatical Can-Do Statements and Release Hierarchy](https://github.com/arachnid-twerp/lexical-frame-app/wiki/%23-FF%E2%80%9005-%E2%80%94-Grammatical-Can%E2%80%90Do-Statements-and-Release-Hierarchy)
+- FF-07 — Data Model and Relationship Schema *(to be created before detailed database implementation)*
 
