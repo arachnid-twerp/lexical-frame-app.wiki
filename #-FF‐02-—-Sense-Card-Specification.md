@@ -140,8 +140,8 @@ A sense-card implementation is not complete until:
 
 ## 9. Related specifications
 
-- `FF-01_Product_Architecture_and_Terminology.md`
-- `FF-04_Lexical_Unit_and_Forms_Specification.md`
-- `FF-06_Learning_Progress_and_Mastery_Model.md`
-- `FF-08_Card_Visual_Design_and_Component_Schematics.md` (to be created when detailed visual design begins)
+- [FF-01 — Product Architecture and Terminology](https://github.com/arachnid-twerp/lexical-frame-app/wiki/%23-FF%E2%80%9001-%E2%80%94-Product-Architecture-and-Terminology)
+- [FF-04 — Lexical Unit and Forms Specification](https://github.com/arachnid-twerp/lexical-frame-app/wiki/%23-FF%E2%80%9004-%E2%80%94-Lexical-Unit-and-Forms-Specification)
+- [FF-06 — Learning Progress and Mastery Model](https://github.com/arachnid-twerp/lexical-frame-app/wiki/%23-FF%E2%80%9006-%E2%80%94-Learning-Progress-and-Mastery-Model)
+- FF-08 — Card Visual Design and Component Schematics *(to be created when detailed visual design begins)*
 
