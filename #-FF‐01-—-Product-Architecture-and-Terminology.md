@@ -142,8 +142,8 @@ A lexical unit is the underlying vocabulary item; a lexical form is the form pro
 ## 6. Related specifications
 
 - [Sense Card Specification](https://github.com/arachnid-twerp/lexical-frame-app/wiki/%23-FF%E2%80%9002-%E2%80%94-Sense-Card-Specification)
-- `FF-03_Grammar_Card_Specification.md`
-- `FF-04_Lexical_Unit_and_Forms_Specification.md`
-- `FF-05_Grammatical_Can_Do_and_Release_Hierarchy.md`
-- `FF-06_Learning_Progress_and_Mastery_Model.md`
+- [Grammar Card Specification](https://github.com/arachnid-twerp/lexical-frame-app/wiki/%23-FF%E2%80%9003-%E2%80%94-Grammar-Card-Specification)
+- [Lexical Unit and Forms Specification](https://github.com/arachnid-twerp/lexical-frame-app/wiki/%23-FF%E2%80%9004-%E2%80%94-Lexical-Unit-and-Forms-Specification)
+- [Grammatical Can-Do and Release Hierarchy](https://github.com/arachnid-twerp/lexical-frame-app/wiki/%23-FF%E2%80%9005-%E2%80%94-Grammatical-Can-Do-and-Release-Hierarchy)
+- [Learning Progress and Mastery Model](https://github.com/arachnid-twerp/lexical-frame-app/wiki/%23-FF%E2%80%9006-%E2%80%94-Learning-Progress-and-Mastery-Model)
 
